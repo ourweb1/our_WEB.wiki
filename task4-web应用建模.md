@@ -3,7 +3,7 @@
 ### 1.用例图
 ![用例图](https://github.com/ourweb1/our_WEB/blob/master/model/%E7%94%A8%E4%BE%8B%E5%9B%BE.PNG)
 
-### 2.活动图
+### 2.发布二手信息活动图
 ![活动图](https://github.com/ourweb1/our_WEB/blob/master/model/%E4%BA%8C%E6%89%8B%E4%BF%A1%E6%81%AF%E5%8F%91%E5%B8%83%E6%B4%BB%E5%8A%A8%E5%9B%BE.PNG)
 
 ## 二、内容建模
@@ -24,7 +24,7 @@
 ### 1.静态建模
 ![展示静态](https://github.com/ourweb1/our_WEB/blob/master/model/%E4%BA%8C%E6%89%8B%E4%BF%A1%E6%81%AF%E5%B1%95%E7%A4%BA%E9%9D%99%E6%80%81%E6%A8%A1%E5%9E%8B.PNG)
 
-### 2.动态建模
+### 2.发布消息动态建模
 ![展示动态](https://github.com/ourweb1/our_WEB/blob/master/model/%E4%BA%8C%E6%89%8B%E4%BF%A1%E6%81%AF%E5%8F%91%E5%B8%83%E5%B1%95%E7%A4%BA%E5%8A%A8%E6%80%81%E5%BB%BA%E6%A8%A1.PNG)
 
 
