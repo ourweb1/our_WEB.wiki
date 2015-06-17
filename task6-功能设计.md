@@ -10,6 +10,6 @@
 ![发布](https://github.com/ourweb1/our_WEB/blob/master/function%20design/Goods%20released.bmp)
 
 ###  评价功能
-用户在评价商品界面可以对任意商品进行评价或者查看别人的评价。
-未登录的用户可以查看评价，但是只能匿名评价。
++ 用户在评价商品界面可以对任意商品进行评价或者查看别人的评价。
++ 未登录的用户可以查看评价，但是只能匿名评价。
 ![评价](https://github.com/ourweb1/our_WEB/blob/master/function%20design/evaluation.bmp "评价")
