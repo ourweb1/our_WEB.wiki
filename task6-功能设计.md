@@ -20,5 +20,4 @@
 + 可以查看商品详情
 + 通过点击商品可以看到商品的信息，包含外观，尺寸，价格等各方面信息。
 
-
-![评价](github.com/ourweb1/our_WEB/blob/master/function%20design/goods%20choice.bmp)
+![评价](https://github.com/ourweb1/our_WEB/blob/master/function%20design/goods%20choice.bmp)
