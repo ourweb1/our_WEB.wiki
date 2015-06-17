@@ -10,7 +10,9 @@
 ![Framework grap](https://raw.githubusercontent.com/ourweb1/our_WEB/master/Content%20design/Framework%20grap.bmp)
 
 主要内容模型
+
 ![Main content model](https://raw.githubusercontent.com/ourweb1/our_WEB/master/Content%20design/Main%20content%20model.bmp)
+
 1、组织系统 　　在组织方式上采用了层次结构和网络结构，具体如下：
 　　（1）层次结构： 在导航网站的首页，对物品进行了详细的分类，图书区、衣物区、生活用品区、其他；各个其下还有两个区：二手摊位和求购区。
 　　（2）网络结构：用户登录发表言论，也可以在没有登录的情况下进行查看物品，登录后可以对购买的物品进行评价，其他用户都可以有同样的行为，这就形成了用户之间交互的交叉性，形成了网状结构的交互。
