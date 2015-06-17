@@ -13,3 +13,12 @@
 + 用户在评价商品界面可以对任意商品进行评价或者查看别人的评价。
 + 未登录的用户可以查看评价，但是只能匿名评价。
 ![评价](https://github.com/ourweb1/our_WEB/blob/master/function%20design/evaluation.bmp "评价")
+
+
+###  选择商品功能
+    + 用户可以在商品陈列列表选择自己感兴趣的商品	
+    + 可以查看商品详情
+    + 通过点击商品可以看到商品的信息，包含外观，尺寸，价格等各方面信息。
+
+
+![评价](github.com/ourweb1/our_WEB/blob/master/function%20design/goods%20choice.bmp)
