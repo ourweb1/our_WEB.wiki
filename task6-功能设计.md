@@ -20,4 +20,10 @@
 + 可以查看商品详情
 + 通过点击商品可以看到商品的信息，包含外观，尺寸，价格等各方面信息。
 
-![评价](https://github.com/ourweb1/our_WEB/blob/master/function%20design/goods%20choice.bmp)
+![选择](https://github.com/ourweb1/our_WEB/blob/master/function%20design/goods%20choice.bmp)
+
+### 用户管理功能设计
++   若用户没有注册，可点击“注册”进行相关个人信息的填写，否则点击“登录”进行登录。如果用户忘记密码，可根据用户之前的相关信息来找回密码。
++   用户登陆后，可进行个人信息的补充或删除。
+
+![用户](https://github.com/ourweb1/our_WEB/blob/master/function%20design/User%20management.bmp)
